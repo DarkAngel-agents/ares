@@ -35,6 +35,18 @@ with one principle — the filesystem is a moving target.
 
 Concept stage. Active development starts when ARGOS reaches v2.
 
+## Builds
+
+| Build | Target | Price |
+|-------|--------|-------|
+| **ARES** | Infrastructure, security-critical systems | Commercial |
+| **Achilles** | Engineers, homelabs, public | Free forever |
+
+Same codebase. Different compile targets. Achilles is ARES without the moving parts.
+Achilles ships with a fully functional AI-native desktop — natural language shell,
+zero installer, drop and boot. Built for the person who knows what they are doing
+but does not want to spend a week setting up an OS.
+
 ## Related
 
 - [ARGOS](https://github.com/DarkAngel-agents/argos) — the AI that runs on ARES
