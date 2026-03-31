@@ -1,6 +1,6 @@
 # ARES
 
-**Achilles on steroids.**
+**AEGIS on steroids.**
 
 Concept stage. Not open. Not free. Not for everyone.
 
@@ -40,10 +40,10 @@ Concept stage. Active development starts when ARGOS reaches v2.
 | Build | Target | Price |
 |-------|--------|-------|
 | **ARES** | Infrastructure, security-critical systems | Commercial |
-| **Achilles** | Engineers, homelabs, public | Free forever |
+| **AEGIS** | Engineers, homelabs, public | Free forever |
 
-Same codebase. Different compile targets. Achilles is ARES without the moving parts.
-Achilles ships with KDE Plasma + ARGOS integrated as a system-level assistant.
+Same codebase. Different compile targets. AEGIS is ARES without the moving parts.
+AEGIS ships with KDE Plasma + ARGOS integrated as a system-level assistant.
 Not a replacement for the desktop — an addition to it. One shortcut opens ARGOS,
 you tell it what you want, it handles the rest. Zero installer. Drop and boot.
 Built for the person who knows what they are doing but does not want to spend a week setting up an OS.
@@ -52,7 +52,7 @@ Desktop environment is selectable at compile time: KDE Plasma (default), GNOME, 
 ## Related
 
 - [ARGOS](https://github.com/DarkAngel-agents/argos) — the AI that runs on ARES
-- [ACHILLES](https://github.com/DarkAngel-agents/achilles) — the free brother
+- [ACHILLES](https://github.com/DarkAngel-agents/aegis) — the free brother
 - NEXUS — coming soon
 
 ---
